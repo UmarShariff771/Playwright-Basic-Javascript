@@ -1,0 +1,32 @@
+{
+  "name": "playwright-basic-javascript",
+  "version": "1.0.0",
+  "description": "Basic Tests with playwright Javascript automation",
+  "main": "index.js",
+  "scripts": {
+    "clean:reports": "rmdir /s /q playwright-report && rmdir /s /q test-results && rmdir /s /q screenshot",
+    "test": "npx playwright test --headed",
+    "testUI": "npx playwright test --ui",
+    "testDebug": "npx playwright test tests/NetworkTest.spec.js --debug --headed",
+    "report": "npx playwright show-report"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/UmarShariff771/Playwright-Basic-Javascript.git"
+  },
+  "keywords": [],
+  "author": "Umar Shariff",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/UmarShariff771/Playwright-Basic-Javascript/issues"
+  },
+  "homepage": "https://github.com/UmarShariff771/Playwright-Basic-Javascript#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.10.0"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  }
+}
